@@ -23,6 +23,14 @@ export type Vendor = {
   updated_at: string
 }
 
+export type VendorPayment = {
+  id: string
+  user_id: string
+  vendor_id: string
+  month: string // 'YYYY-MM-DD' (first of month)
+  paid_at: string
+}
+
 export const PAYMENT_METHOD_LABELS: Record<PaymentMethod, string> = {
   bill_dot_com: 'Bill.com',
   mailed_check: 'Mailed check',
